@@ -1,0 +1,7 @@
+{
+  "total_accounts": 20000,
+  "concurrency": 5,
+  "delay_min": 30,
+  "delay_max": 60,
+  "stagger_time": 10
+}
